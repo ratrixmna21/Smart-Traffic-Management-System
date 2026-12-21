@@ -72,6 +72,10 @@ This file contains the complete network and IoT simulation of the project.
 4. Explore the connected IoT devices and their configurations.
 5. Trigger the sensors to observe the automated system responses.
 
+
+## Demonstration Video
+you can see the demonstration here - https://lnkd.in/p/gRkDWmSg
+
 ## Learning Outcomes
 
 Through this project, we explored:
